@@ -1,0 +1,1 @@
+# Oracle-APEX-Insert-Multiple-Checkbox-Values-with-Confirmation-Message
